@@ -30,6 +30,8 @@ Ik heb zo goed mogelijk geprobeerd mijn design na te maken. Ik had wat moeite me
 Ik heb al mijn werk gepusht naar github en ik heb mijn project m.b.v. Cyclic live gezet op de volgende link: https://combative-bell-bottoms-eel.cyclic.app/
 
 ## Testen
+![image](https://user-images.githubusercontent.com/112858394/218053517-af14d749-ab9e-42c4-bcda-4dfd940a2d7b.png)
+
 
 # Samenwerken
 Ik heb Sacha geholpen met het inladen van zijn afbeeldingen. Dit lukte mij eerst ook niet, maar na wat hulp van Krijn en Tom lukte mij dit en kon ik dus Sacha ermee helpen. Ik heb Sacha hierna ook nog uitgelegd wat perspective bij een flip betekent.
